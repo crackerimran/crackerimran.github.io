@@ -41,6 +41,7 @@ The contact form in `index.html` is pre-configured with client-side validation a
 - Replace `https://crackerimran.github.io/` in `sitemap.xml` and `robots.txt` if you attach a custom domain.
 
 ## Deployment
+Live Link: https://crackerimran.github.io/
 
 ### GitHub Pages
 1. Push the repository to GitHub (e.g., `crackerimran.github.io`).
