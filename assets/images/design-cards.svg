@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0D1117"/>
+  <!-- Back card -->
+  <g transform="translate(230, 110) rotate(-6)">
+    <rect width="420" height="240" rx="12" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+    <rect x="32" y="32" width="44" height="44" rx="8" fill="#0D1117" stroke="#10B981" stroke-width="1.5"/>
+    <text x="54" y="59" fill="#FFFFFF" font-family="monospace" font-weight="700" font-size="14" text-anchor="middle">IIH</text>
+    <text x="32" y="185" fill="#8B949E" font-family="monospace" font-size="12">3.5 × 2.0 IN  •  MATTE OBSIDIAN STOCK</text>
+  </g>
+  <!-- Front card -->
+  <g transform="translate(170, 235) rotate(3)">
+    <rect width="440" height="250" rx="12" fill="#12171E" stroke="#10B981" stroke-width="1.5"/>
+    <text x="36" y="68" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="24">Imran Ibne Hossain</text>
+    <text x="36" y="94" fill="#10B981" font-family="monospace" font-size="12">SOFTWARE ENGINEER  |  DESIGNER</text>
+    <line x1="36" y1="130" x2="404" y2="130" stroke="#30363D"/>
+    <text x="36" y="165" fill="#8B949E" font-family="monospace" font-size="12">imranibnehossain085@gmail.com</text>
+    <text x="36" y="188" fill="#8B949E" font-family="monospace" font-size="12">github.com/crackerimran</text>
+    <text x="36" y="211" fill="#06B6D4" font-family="monospace" font-size="12">Dhaka, Bangladesh</text>
+  </g>
+</svg>

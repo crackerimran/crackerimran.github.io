@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" width="480" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#30363D" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="560" fill="url(#bg)"/>
+  <rect width="480" height="560" fill="url(#grid)"/>
+  <rect width="480" height="560" fill="url(#glow)"/>
+  <!-- Registration marks -->
+  <path d="M24 44 V24 H44 M436 24 H456 V44 M24 516 V536 H44 M436 536 H456 V516" fill="none" stroke="#10B981" stroke-width="1.5" stroke-opacity="0.7"/>
+  <!-- Minimalist geometric portrait silhouette -->
+  <circle cx="240" cy="205" r="68" fill="#1F2630" stroke="#30363D" stroke-width="1.5"/>
+  <path d="M122 455 C122 365, 172 315, 240 315 C308 315, 358 365, 358 455 Z" fill="#1F2630" stroke="#30363D" stroke-width="1.5"/>
+  <!-- Monogram badge -->
+  <rect x="175" y="482" width="130" height="32" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="240" y="502" fill="#8B949E" font-family="monospace" font-size="11" text-anchor="middle" letter-spacing="1.5">PORTRAIT SLOT</text>
+</svg>

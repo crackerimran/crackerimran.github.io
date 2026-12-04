@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0D1117"/>
+  <rect x="60" y="60" width="680" height="480" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+  <!-- Top window bar -->
+  <circle cx="92" cy="88" r="5" fill="#30363D"/>
+  <circle cx="110" cy="88" r="5" fill="#30363D"/>
+  <circle cx="128" cy="88" r="5" fill="#10B981"/>
+  <line x1="60" y1="112" x2="740" y2="112" stroke="#30363D"/>
+  <!-- Sidebar -->
+  <rect x="84" y="136" width="150" height="380" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <rect x="100" y="160" width="118" height="28" rx="6" fill="#10B981" fill-opacity="0.15" stroke="#10B981"/>
+  <rect x="100" y="204" width="90" height="12" rx="4" fill="#30363D"/>
+  <rect x="100" y="232" width="105" height="12" rx="4" fill="#30363D"/>
+  <rect x="100" y="260" width="80" height="12" rx="4" fill="#30363D"/>
+  <!-- Main telemetry panel -->
+  <rect x="254" y="136" width="462" height="170" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <polyline points="280,265 340,235 400,248 460,195 520,210 580,170 640,185 690,155" fill="none" stroke="#10B981" stroke-width="3"/>
+  <polyline points="280,280 340,270 400,260 460,245 520,250 580,225 640,230 690,210" fill="none" stroke="#06B6D4" stroke-width="2" stroke-dasharray="5 5"/>
+  <!-- Lower cards -->
+  <rect x="254" y="326" width="220" height="190" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <circle cx="364" cy="421" r="52" fill="none" stroke="#30363D" stroke-width="10"/>
+  <circle cx="364" cy="421" r="52" fill="none" stroke="#10B981" stroke-width="10" stroke-dasharray="230 330" transform="rotate(-90 364 421)"/>
+  <rect x="496" y="326" width="220" height="190" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <rect x="520" y="362" width="172" height="14" rx="4" fill="#10B981" fill-opacity="0.7"/>
+  <rect x="520" y="394" width="132" height="14" rx="4" fill="#06B6D4" fill-opacity="0.7"/>
+  <rect x="520" y="426" width="154" height="14" rx="4" fill="#30363D"/>
+  <rect x="520" y="458" width="110" height="14" rx="4" fill="#30363D"/>
+</svg>

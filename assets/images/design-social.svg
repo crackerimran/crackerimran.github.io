@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0D1117"/>
+  <rect x="64" y="75" width="672" height="380" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="104" y="115" width="140" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981"/>
+  <text x="174" y="133" fill="#10B981" font-family="monospace" font-size="12" text-anchor="middle">KEYNOTE DECK</text>
+  <text x="104" y="205" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="38">Structured Engineering</text>
+  <text x="104" y="250" fill="#8B949E" font-family="sans-serif" font-weight="600" font-size="32">&amp; Visual Clarity</text>
+  <rect x="104" y="295" width="180" height="95" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <text x="124" y="335" fill="#06B6D4" font-family="monospace" font-size="22" font-weight="700">16:9</text>
+  <text x="124" y="362" fill="#8B949E" font-family="monospace" font-size="12">MODULAR SLIDE GRID</text>
+  <rect x="304" y="295" width="180" height="95" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <text x="324" y="335" fill="#10B981" font-family="monospace" font-size="22" font-weight="700">AA+</text>
+  <text x="324" y="362" fill="#8B949E" font-family="monospace" font-size="12">CONTRAST VERIFIED</text>
+  <rect x="504" y="295" width="192" height="95" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <text x="524" y="335" fill="#FFFFFF" font-family="monospace" font-size="22" font-weight="700">24px</text>
+  <text x="524" y="362" fill="#8B949E" font-family="monospace" font-size="12">BASELINE RHYTHM</text>
+  <text x="64" y="510" fill="#8B949E" font-family="monospace" font-size="13">PRESENTATION &amp; SOCIAL CAROUSEL SYSTEM</text>
+</svg>
