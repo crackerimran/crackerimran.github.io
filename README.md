@@ -22,23 +22,6 @@ A dependency-free, responsive personal portfolio built with semantic HTML5, modu
 └── README.md
 ```
 
-## Customization Guide
-
-### 1. Swapping Your Portrait & Graphic Design Works
-- **Hero Portrait:** Replace `assets/images/portrait-placeholder.svg` with your portrait image (e.g., `portrait.jpg`) and update the `<img>` `src` inside the `.portrait-frame` block in `index.html`.
-- **Design Portfolio Gallery:** Add your artwork files into `assets/images/` and update the `PORTFOLIO_DATA.designs` array inside `js/data.js`. Each item supports `title`, `category`, `image`, `client`, `tools`, and `brief`.
-
-### 2. Updating Your CV PDF
-- Replace `assets/cv/Imran_Ibne_Hossain_CV.pdf` with your finalized CV PDF using the exact same filename so all "Download CV" buttons work automatically.
-
-### 3. Activating Live Contact Form Submissions
-The contact form in `index.html` is pre-configured with client-side validation and static-host support:
-1. Create a free form endpoint at [Formspree](https://formspree.io/) or [Web3Forms](https://web3forms.com/).
-2. Open `index.html` and locate `<form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">`.
-3. Replace `YOUR_FORM_ID` with your live Formspree form ID (or point `action` to `https://api.web3forms.com/submit` with a hidden `access_key` input).
-
-### 4. Updating Canonical Domain in `sitemap.xml` & `robots.txt`
-- Replace `https://crackerimran.github.io/` in `sitemap.xml` and `robots.txt` if you attach a custom domain.
 
 ## Deployment
 Live Link: https://crackerimran.github.io/
